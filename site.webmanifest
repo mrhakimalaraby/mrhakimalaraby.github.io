@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "الأستاذ/ حكيم العربي",
+  "short_name": "الحكيم",
+  "description": "شرح بالفيديو ومذكرة وتدريبات لكل درس في اللغة العربية.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#1746D1",
+  "theme_color": "#1746D1",
+  "icons": [
+    { "src": "/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
